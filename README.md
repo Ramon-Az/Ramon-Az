@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Ramon Azevedo
 - 👀 I’m interested in IA, ML and Cloud
-- 🌱 I’m currently learning cloud programation
+- 🌱 I’m currently learning cloud
 - 💞️ I’m looking to collaborate on projects
 - 📫 How to reach me in ramon.azvdo@gmail.com
 
