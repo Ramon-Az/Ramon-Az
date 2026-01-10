@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Ramon Azevedo
-- 👀 I’m interested in ...
+- 👀 I’m interested in IA and ML
 - 🌱 I’m currently learning cloud programation
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me in ramon.azvdo@gmail.com
