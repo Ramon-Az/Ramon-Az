@@ -34,7 +34,7 @@ Profissional de tecnologia com formação em **Física** e atuação em pesquisa
 
 ### 📫 Contato & Redes
 - **LinkedIn:** [https://www.linkedin.com/in/ramon-azevedo](https://www.linkedin.com/in/ramon-azevedo)
-- **Currículo Lattes:** [lattes.cnpq.br/3554430947801144](http://cnpq.br)
+- **Currículo Lattes:** [lattes.cnpq.br/3554430947801144](https://busca-cv-lattes.cnpq.br/curriculo/3554430947801144)
 - **E-mail:** ramon.azvdo@gmail.com
 
 
